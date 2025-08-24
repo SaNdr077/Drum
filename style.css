@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgba(41, 41, 95, 0.93);
+    flex-wrap: wrap;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 170px;
+    flex-wrap: wrap;
+    
+}
+section{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+h1{
+    font-size: 5rem;
+    color: white;
+    text-shadow: 3px 0 5px #DA0463;
+}
+
+.btn{
+    border: none;
+    width: 150px;
+    height: 150px;
+    background-color: rgb(255, 255, 255);
+    font-size: 5rem;
+    color: #DA0463;
+    text-shadow: 3px 0 0px hsl(0, 0%, 100%);
+    font-weight: 600;
+    border-radius: 10px;
+    border: 10px solid rgb(68, 85, 131);
+    
+}
+
+#btn1{
+    background-image: url(./image/crash.png);
+    border-radius: 10px;
+}
+#btn2{
+    background-image: url(./image/kick.png);
+    border-radius: 15px;
+}
+#btn3{
+    background-image: url(./image/snare.png);
+    border-radius: 15px;
+}
+#btn4{
+    background-image: url(./image/tom1.png);
+    border-radius: 15px;
+}
+#btn5{
+    background-image: url(./image/tom2.png);
+    border-radius: 15px;
+}
+#btn6{
+    background-image: url(./image/tom3.png);
+    border-radius: 15px;
+}
+#btn7{
+    background-image: url(./image/tom4.png);
+    border-radius: 15px;
+}
